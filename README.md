@@ -1,6 +1,24 @@
-# Project blog
+# eelizan1.github.io
 
-A simple Jekyll blog hosted on GitHub Pages. Every push to `main` rebuilds and
+Personal freelance site with a blog, built with Jekyll and hosted on GitHub Pages.
+
+## Site structure
+
+- `/` home page: hero, about, services, selected work, latest posts, contact (`_layouts/landing.html`, about text in `index.md`)
+- `/work/` all projects (`work.md`)
+- `/blog/` all posts (`blog/index.html`); posts live at `/blog/YYYY/MM/DD/slug/`, feed at `/blog/feed.xml`
+- `/about/` longer about page (`about.md`)
+
+## Edit content
+
+- Services: `_data/services.yml`
+- Projects: `_data/projects.yml` (`writeup:` links a project to its blog post, `link:` to a live site)
+- Tagline, title, and optional contact email: `_config.yml` (uncomment `email:` to show an Email button)
+- Old post URLs: add `redirect_from:` to a post's front matter
+
+## Hosting
+
+Every push to `main` rebuilds the site. Every push to `main` rebuilds and
 publishes the site automatically (Settings > Pages > Source: "Deploy from a branch", `main`, `/ (root)`).
 
 ## Add a new post

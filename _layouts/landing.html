@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<div class="landing">
+
+  <section class="hero">
+    <p class="eyebrow">Freelance software engineer</p>
+    <h1 class="hero-title">{{ page.headline | default: site.title }}</h1>
+    <p class="hero-lede">{{ page.lede | default: site.tagline }}</p>
+    <p class="hero-actions">
+      <a class="button" href="#contact">Start a project</a>
+      <a class="button button-quiet" href="{{ "/work/" | relative_url }}">See my work</a>
+    </p>
+  </section>
+
+  <section class="section" id="about">
+    <h2 class="section-heading">About</h2>
+    <div class="section-body">{{ content }}</div>
+  </section>
+
+  <section class="section" id="services">
+    <h2 class="section-heading">Services</h2>
+    <div class="service-grid">
+      {%- for s in site.data.services -%}
+      <div class="service-card">
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+      </div>
+      {%- endfor -%}
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <h2 class="section-heading">Selected work</h2>
+    {%- for p in site.data.projects limit: 3 -%}{% include project-card.html project=p %}{%- endfor -%}
+    <p class="more-link"><a href="{{ "/work/" | relative_url }}">All projects</a></p>
+  </section>
+
+  <section class="section" id="writing">
+    <h2 class="section-heading">From the blog</h2>
+    {% include post-list.html posts=site.posts limit=3 %}
+    <p class="more-link"><a href="{{ "/blog/" | relative_url }}">All posts</a></p>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2 class="section-heading">Contact</h2>
+    <p>Have a project in mind, or a process that eats too much of your week? Tell me about it and I'll reply with how I'd approach it.</p>
+    <p class="hero-actions">
+      {%- if site.email -%}<a class="button" href="mailto:{{ site.email }}">Email me</a>{%- endif -%}
+      <a class="button{% if site.email %} button-quiet{% endif %}" href="https://github.com/{{ site.minima.social_links.github }}">GitHub</a>
+    </p>
+  </section>
+
+</div>

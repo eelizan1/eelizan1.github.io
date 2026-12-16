@@ -1,0 +1,6 @@
+- title: Juniper
+  kicker: AI ordering assistant
+  year: "2026"
+  summary: A text-message ordering assistant for a one-person sourdough bakery. Customers and the baker text one number, two Claude agents handle the conversations, and plain Python decides every price, pickup window and status. Includes a web dashboard for the baker.
+  stack: [Python, Claude, SMS, SQLite, Streamlit]
+  writeup: /blog/2026/12/15/building-juniper/

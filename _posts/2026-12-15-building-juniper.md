@@ -8,6 +8,8 @@ author: Enrico Elizan
 reading_time: "12 min read"
 categories: projects
 tags: [juniper, ai-agents, claude, python, sms]
+redirect_from:
+  - /2026/12/15/building-juniper/
 excerpt: "Customers and the baker text one phone number. Two Claude agents handle the conversations, and plain Python decides every price, pickup window and status."
 ---
 

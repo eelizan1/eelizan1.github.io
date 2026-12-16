@@ -1,0 +1,8 @@
+- title: Custom web apps and internal tools
+  summary: Ordering systems, dashboards and admin tools shaped around how your business already runs, not the other way around.
+- title: AI assistants and automation
+  summary: Text, chat and email assistants built on large language models, with plain code in charge of prices, rules and anything that has to be right.
+- title: Backend systems and integrations
+  summary: Python services, databases and APIs, wired into the tools you use, such as SMS, payments, email and spreadsheets.
+- title: From prototype to production
+  summary: A working demo in days to test the idea, then hosting, monitoring and the hardening it needs to run every day.

@@ -1,16 +1,30 @@
-title: Enrico's Project Notes
-description: Write-ups of things I'm building.
+title: Enrico Elizan
+tagline: Software engineer building practical apps, tools and AI assistants for small businesses.
+description: Freelance software engineer. Custom web apps, AI assistants and backend systems for small businesses, plus write-ups of what I'm building.
 author: Enrico Elizan
 url: "https://eelizan1.github.io"
 baseurl: ""   # set to "/<repo-name>" if this is not the <user>.github.io repo
+
+# Optional: set this to show an email button in the Contact section and footer.
+# email: you@example.com
 
 theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-redirect-from
 
-permalink: /:year/:month/:day/:title/
+# Blog posts live under /blog/
+permalink: /blog/:year/:month/:day/:title/
 timezone: America/New_York
+
+feed:
+  path: blog/feed.xml
+
+header_pages:
+  - work.md
+  - blog/index.html
+  - about.md
 
 minima:
   show_excerpts: true
@@ -22,3 +36,4 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - vendor

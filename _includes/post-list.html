@@ -1,0 +1,11 @@
+<ul class="post-list">
+  {%- assign n = include.limit | default: 1000 -%}
+  {%- for post in include.posts limit: n -%}
+  <li>
+    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+    <span class="post-meta">{{ post.date | date: date_format }}{% if post.reading_time %}<span class="dot">&middot;</span>{{ post.reading_time }}{% endif %}</span>
+    <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    {%- if site.minima.show_excerpts -%}<div class="post-excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</div>{%- endif -%}
+  </li>
+  {%- endfor -%}
+</ul>

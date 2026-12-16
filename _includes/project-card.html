@@ -1,0 +1,13 @@
+{%- assign p = include.project -%}
+<article class="project-card">
+  <p class="eyebrow">{{ p.kicker }}{% if p.year %} &middot; {{ p.year }}{% endif %}</p>
+  <h3 class="project-title">{{ p.title }}</h3>
+  <p class="project-summary">{{ p.summary }}</p>
+  {%- if p.stack -%}
+  <ul class="tag-list">{% for t in p.stack %}<li>{{ t }}</li>{% endfor %}</ul>
+  {%- endif -%}
+  <p class="project-links">
+    {%- if p.writeup -%}<a href="{{ p.writeup | relative_url }}">Read the write-up</a>{%- endif -%}
+    {%- if p.link -%}<a href="{{ p.link }}">Visit project</a>{%- endif -%}
+  </p>
+</article>
