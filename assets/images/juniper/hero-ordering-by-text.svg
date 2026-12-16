@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><pattern id="s" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="48" height="48" fill="#f4f0e9"/><rect width="22" height="48" fill="#ede8df"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#s)"/>
+<rect x="20" y="20" width="1560" height="860" rx="24" fill="none" stroke="#beb6aa" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="800.0" y="408" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="3" fill="#827a70">SCREENSHOT COMING SOON</text>
+<text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#3c342c"><tspan x="800.0" y="478">Hero: a customer ordering by text</tspan></text>
+</svg>
