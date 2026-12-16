@@ -43,10 +43,6 @@ layout: default
   <section class="section contact" id="contact">
     <h2 class="section-heading">Contact</h2>
     <p>Have a project in mind, or a process that eats too much of your week? Tell me about it and I'll reply with how I'd approach it.</p>
-    <p class="hero-actions">
-      {%- if site.email -%}<a class="button" href="mailto:{{ site.email }}">Email me</a>{%- endif -%}
-      {%- if site.phone -%}<a class="button button-quiet" href="tel:+1{{ site.phone | remove: '-' }}">Call or text</a>{%- endif -%}
-    </p>
     <ul class="contact-list">
       {%- if site.email -%}<li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{%- endif -%}
       {%- if site.phone -%}<li><span>Phone</span><a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a></li>{%- endif -%}
