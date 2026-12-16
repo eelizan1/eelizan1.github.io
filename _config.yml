@@ -24,9 +24,9 @@ feed:
   path: blog/feed.xml
 
 header_pages:
+  - about.md
   - work.md
   - blog/index.html
-  - about.md
 
 minima:
   show_excerpts: true
