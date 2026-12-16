@@ -1,0 +1,22 @@
+title: Enrico's Project Notes
+description: Write-ups of things I'm building.
+author: Enrico Elizan
+url: "https://eelizan1.github.io"
+baseurl: ""   # set to "/<repo-name>" if this is not the <user>.github.io repo
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:day/:title/
+timezone: America/New_York
+
+minima:
+  social_links:
+    github: eelizan1
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
