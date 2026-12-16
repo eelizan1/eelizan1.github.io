@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-hero">
+    {%- if page.eyebrow -%}<p class="eyebrow">{{ page.eyebrow | escape }}</p>{%- endif -%}
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    {%- if page.subtitle -%}<p class="post-subtitle">{{ page.subtitle | escape }}</p>{%- endif -%}
+    <p class="post-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {{ page.date | date: date_format }}
+      </time>
+      {%- if page.reading_time -%}<span class="dot">&middot;</span>{{ page.reading_time }}{%- endif -%}
+      {%- if page.author -%}<span class="dot">&middot;</span><span itemprop="author">{{ page.author }}</span>{%- endif -%}
+    </p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>

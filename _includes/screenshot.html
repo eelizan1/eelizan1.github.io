@@ -1,0 +1,13 @@
+{%- comment -%}
+Usage:
+  {% include screenshot.html title="Baker dashboard" caption="What the baker sees" %}
+When the image exists, add src="/assets/images/juniper/file.png" and it replaces the placeholder.
+{%- endcomment -%}
+<figure class="figure{% unless include.src %} figure-placeholder{% endunless %}">
+  {%- if include.src -%}
+    <img src="{{ include.src | relative_url }}" alt="{{ include.title | escape }}">
+  {%- else -%}
+    <div class="placeholder-box"><span class="placeholder-label">Screenshot</span><span class="placeholder-title">{{ include.title }}</span></div>
+  {%- endif -%}
+  {%- if include.caption -%}<figcaption>{{ include.caption }}</figcaption>{%- endif -%}
+</figure>

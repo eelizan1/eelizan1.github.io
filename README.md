@@ -52,3 +52,13 @@ Then open http://localhost:4000.
 Site title, description and links live in `_config.yml`. The theme is
 [minima](https://github.com/jekyll/minima); edit the `about.md` page or the
 `minima:` settings in `_config.yml` to adjust it.
+
+## Screenshots and figures
+
+Two helpers live in `_includes/`:
+
+- `{% include screenshot.html title="Orders table" caption="..." %}` draws a placeholder box.
+  Add `src="/assets/images/juniper/orders.png"` once the image exists and it shows the image instead.
+- `{% include figure.html src="/assets/images/juniper/diagram.png" caption="..." %}` for diagrams.
+
+Posts can also set `subtitle`, `eyebrow` and `reading_time` in their front matter.

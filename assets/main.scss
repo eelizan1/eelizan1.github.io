@@ -1,0 +1,94 @@
+---
+---
+
+$base-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+$base-font-size: 17px;
+$base-line-height: 1.65;
+$text-color: #1f1e1b;
+$background-color: #f7f5ef;
+$brand-color: #b5543a;
+$grey-color: #6b6860;
+$grey-color-light: #e4e0d5;
+$content-width: 760px;
+
+@import "minima";
+
+$serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$ink-soft: #3d3a34;
+$card: #efece3;
+
+body { -webkit-font-smoothing: antialiased; }
+
+/* Header and footer */
+.site-header { border-top: none; border-bottom: 1px solid $grey-color-light; min-height: 64px; background: $background-color; }
+.site-title, .site-title:visited { font-family: $serif; font-weight: 500; font-size: 22px; letter-spacing: -0.01em; line-height: 64px; color: $text-color; }
+.site-nav .page-link { color: $ink-soft; font-size: 15px; }
+.site-nav { line-height: 64px; }
+.site-footer { border-top: 1px solid $grey-color-light; font-size: 14px; color: $grey-color; }
+.footer-heading { font-family: $serif; font-weight: 500; }
+
+/* Type */
+h1, h2, h3, h4 { font-family: $serif; font-weight: 500; letter-spacing: -0.015em; color: $text-color; }
+a { color: $brand-color; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: darken($brand-color, 10%); }
+.site-title, .site-nav a, .post-link { text-decoration: none; }
+
+/* Home */
+.home .page-heading, .post-list-heading { font-family: $serif; font-weight: 500; }
+.post-list { margin-top: 1.5rem; }
+.post-list > li { padding: 1.5rem 0; border-top: 1px solid $grey-color-light; margin: 0; }
+.post-link { font-family: $serif; font-size: 28px; line-height: 1.25; color: $text-color; display: block; margin: 0.25rem 0; }
+.post-link:hover { color: $brand-color; text-decoration: none; }
+.post-excerpt { color: $ink-soft; }
+
+/* Post hero */
+.post-hero { padding: 3.5rem 0 2.5rem; border-bottom: 1px solid $grey-color-light; margin-bottom: 2.5rem; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: $brand-color; margin-bottom: 1rem; }
+.post-title { font-family: $serif; font-size: 48px; line-height: 1.1; font-weight: 500; letter-spacing: -0.025em; margin-bottom: 1.25rem; }
+@media (max-width: 600px) { .post-title { font-size: 34px; } }
+.post-subtitle { font-family: $serif; font-size: 22px; line-height: 1.45; color: $ink-soft; margin-bottom: 1.5rem; }
+.post-meta { font-size: 14px; color: $grey-color; margin: 0; }
+.post-meta .dot { margin: 0 0.5rem; }
+
+/* Post body */
+.post-content { font-size: 18px; color: $text-color; }
+.post-content p, .post-content li { line-height: 1.75; }
+.post-content h2 { font-size: 32px; line-height: 1.2; margin: 3.25rem 0 1rem; }
+.post-content h3 { font-size: 23px; line-height: 1.3; margin: 2.25rem 0 0.75rem; }
+.post-content blockquote { border-left: 3px solid $brand-color; color: $ink-soft; font-family: $serif; font-size: 21px; font-style: normal; letter-spacing: 0; padding-left: 1.25rem; margin: 2rem 0; }
+.post-content hr { border: none; border-top: 1px solid $grey-color-light; margin: 3rem 0; }
+.post-content table { font-size: 15px; border: none; width: 100%; }
+.post-content table th { background: transparent; border: none; border-bottom: 1px solid $text-color; text-align: left; font-weight: 600; }
+.post-content table td { border: none; border-bottom: 1px solid $grey-color-light; vertical-align: top; }
+.post-content table tr:nth-child(even) { background: transparent; }
+
+code, pre { font-family: $mono; font-size: 0.86em; border: none; background: $card; border-radius: 4px; }
+code { padding: 0.1em 0.35em; }
+pre { padding: 1rem 1.25rem; line-height: 1.55; border-radius: 8px; }
+pre code { background: transparent; padding: 0; }
+.highlight, .highlighter-rouge .highlight { background: $card; border-radius: 8px; }
+
+/* Callout */
+.callout { background: $card; border-radius: 10px; padding: 1.25rem 1.5rem; margin: 2rem 0; font-size: 16px; }
+.callout p:last-child { margin-bottom: 0; }
+.callout strong:first-child { display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: $brand-color; margin-bottom: 0.35rem; }
+
+/* Figures */
+.figure { margin: 2.25rem 0; }
+.figure img { display: block; width: 100%; border-radius: 10px; border: 1px solid $grey-color-light; background: #fff; }
+.figure figcaption { font-size: 14px; color: $grey-color; margin-top: 0.75rem; line-height: 1.5; }
+.placeholder-box { aspect-ratio: 16 / 9; border: 1.5px dashed darken($grey-color-light, 12%); border-radius: 10px; background: repeating-linear-gradient(135deg, $card, $card 12px, lighten($card, 2%) 12px, lighten($card, 2%) 24px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1rem; }
+.placeholder-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: $grey-color; }
+.placeholder-title { font-family: $serif; font-size: 22px; color: $ink-soft; margin-top: 0.35rem; }
+.figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.figure-pair .placeholder-box { aspect-ratio: 9 / 16; }
+@media (max-width: 600px) { .figure-pair { grid-template-columns: 1fr; } }
+
+/* Text conversation sample */
+.sms { background: $card; border-radius: 12px; padding: 1.25rem; margin: 2rem 0; font-size: 15px; line-height: 1.5; }
+.sms p { margin: 0 0 0.6rem; max-width: 80%; padding: 0.55rem 0.85rem; border-radius: 14px; }
+.sms p:last-child { margin-bottom: 0; }
+.sms .in { background: #fff; }
+.sms .out { background: $text-color; color: $background-color; margin-left: auto; }
+.sms .who { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.6; margin-bottom: 0.15rem; }

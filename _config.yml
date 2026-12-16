@@ -13,6 +13,8 @@ permalink: /:year/:month/:day/:title/
 timezone: America/New_York
 
 minima:
+  show_excerpts: true
+  date_format: "%B %-d, %Y"
   social_links:
     github: eelizan1
 
