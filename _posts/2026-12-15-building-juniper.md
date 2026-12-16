@@ -25,7 +25,7 @@ in-house bakery never has time for.
 This post walks through the use case, how the system is put together, and how the two AI agents at
 its center are designed.
 
-{% include screenshot.html src="/assets/images/juniper/hero-ordering-by-text.svg" title="Hero: a customer ordering by text" caption="Placeholder for a hero image: a phone showing a short ordering conversation with Juniper." %}
+{% include screenshot.html src="/assets/images/juniper/hero-ordering-by-text.svg" title="Hero: a customer ordering by text" caption="A customer orders by text. Juniper asks about the heat level, reads back the order and confirms it." %}
 
 ## The use case
 
@@ -86,7 +86,7 @@ Here is a typical exchange:
   <p class="in"><span class="who">Juniper</span>You're all set! A confirmation is on its way by text and email.</p>
 </div>
 
-{% include screenshot.html src="/assets/images/juniper/text-simulator-ordering.svg" title="Text simulator: customer ordering flow" caption="Placeholder: the Streamlit text simulator, showing a new customer placing an order end to end." %}
+{% include screenshot.html src="/assets/images/juniper/text-simulator-ordering.svg" title="Text simulator: customer ordering flow" caption="The Streamlit text simulator, showing a new customer placing an order end to end." %}
 
 ### The stack
 
@@ -240,7 +240,7 @@ open, and always read back a summary before confirming. It also tells the agent 
 if it is unsure, the customer is upset, or the request is outside ordering (custom cakes,
 wholesale, allergy questions it cannot answer from the menu), it calls `handoff_to_baker`.
 
-{% include screenshot.html src="/assets/images/juniper/date-too-soon.svg" title="Customer agent: date too soon, next open dates offered" caption="Placeholder: a customer asks for a date inside the 48 hour cutoff, and Juniper explains why and offers the next open dates." %}
+{% include screenshot.html src="/assets/images/juniper/date-too-soon.svg" title="Customer agent: date too soon, next open dates offered" caption="A customer asks for a date inside the 48 hour cutoff, and Juniper explains why and offers the next open dates." %}
 
 ### The baker agent
 
@@ -256,8 +256,8 @@ question. She can refer to an order by its reference (`J-4F7Q2K`) or by a custom
 agent looks it up and asks only when the name is ambiguous.
 
 <div class="figure-pair">
-{% include screenshot.html src="/assets/images/juniper/baker-bake-summary.svg" title="Baker texting: bake summary" caption="Placeholder: the baker asks how many loaves she needs for Wednesday." %}
-{% include screenshot.html src="/assets/images/juniper/baker-mark-paid.svg" title="Baker texting: mark paid" caption="Placeholder: the baker records a cash payment and confirms it." %}
+{% include screenshot.html src="/assets/images/juniper/baker-bake-summary.svg" title="Baker texting: bake summary" caption="The baker asks how many loaves she needs for Wednesday." %}
+{% include screenshot.html src="/assets/images/juniper/baker-mark-paid.svg" title="Baker texting: mark paid" caption="The baker records a cash payment and confirms it." %}
 </div>
 
 ### Giving the model the right context
@@ -288,7 +288,7 @@ Juniper stops answering that customer and forwards their texts to her. She repli
 when she is done she hands the chat back. Juniper picks up where she left off, and her messages show
 up in the agent's history marked as sent by the baker.
 
-{% include screenshot.html src="/assets/images/juniper/handoff-to-baker.svg" title="Handoff: baker takes over a conversation" caption="Placeholder: a request for a custom cake is handed to the baker, who replies directly." %}
+{% include screenshot.html src="/assets/images/juniper/handoff-to-baker.svg" title="Handoff: baker takes over a conversation" caption="A request for a custom cake is handed to the baker, who replies directly." %}
 
 ## The baker's view
 
@@ -297,11 +297,11 @@ easier to see than to ask about.
 
 {% include screenshot.html src="/assets/images/juniper/admin-orders-dashboard.png" title="Juniper Sourdough admin web app: Orders" caption="The Orders view in the baker's web app: filter by status, payment and pickup dates, see totals and what is still unpaid, and update or hand-enter an order." %}
 
-{% include screenshot.html src="/assets/images/juniper/pickup-calendar.svg" title="Pickup calendar" caption="Placeholder: the week's pickups by day and window, with loaf counts." %}
+{% include screenshot.html src="/assets/images/juniper/pickup-calendar.svg" title="Pickup calendar" caption="The week's pickups by day and window, with loaf counts." %}
 
-{% include screenshot.html src="/assets/images/juniper/admin-assistant.svg" title="Admin assistant" caption="Placeholder: the baker's own chat with Juniper, with shortcut buttons and Confirm and Discard buttons for a pending change." %}
+{% include screenshot.html src="/assets/images/juniper/admin-assistant.svg" title="Admin assistant" caption="The baker's own chat with Juniper, with shortcut buttons and Confirm and Discard buttons for a pending change." %}
 
-{% include screenshot.html src="/assets/images/juniper/audit-log.svg" title="Audit log" caption="Placeholder: every action with who did it and the before and after values." %}
+{% include screenshot.html src="/assets/images/juniper/audit-log.svg" title="Audit log" caption="Every action with who did it and the before and after values." %}
 
 ## Testing without a model
 
