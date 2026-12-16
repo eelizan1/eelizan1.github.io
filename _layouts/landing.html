@@ -9,7 +9,7 @@ layout: default
     <h1 class="hero-title">{{ page.headline | default: site.title }}</h1>
     <p class="hero-lede">{{ page.lede | default: site.tagline }}</p>
     <p class="hero-actions">
-      <a class="button" href="#contact">Start a project</a>
+      <a class="button" href="{{ "/contact/" | relative_url }}">Start a project</a>
       <a class="button button-quiet" href="{{ "/work/" | relative_url }}">See my work</a>
     </p>
     </div>
@@ -17,7 +17,7 @@ layout: default
   </section>
 
   <section class="section" id="about">
-    <h2 class="section-heading">About</h2>
+    <h2 class="section-heading">Hello!</h2>
     <div class="section-body">{{ content }}</div>
   </section>
 
@@ -31,6 +31,7 @@ layout: default
       </div>
       {%- endfor -%}
     </div>
+    <p class="more-link">Interested in working together? <a href="{{ "/contact/" | relative_url }}">Get in touch</a></p>
   </section>
 
   <section class="section" id="work">
@@ -40,13 +41,5 @@ layout: default
   </section>
 
 
-  <section class="section contact" id="contact">
-    <h2 class="section-heading">Contact</h2>
-    <p>Have a project in mind, or a process that eats too much of your week? Tell me about it and I'll reply with how I'd approach it.</p>
-    <ul class="contact-list">
-      {%- if site.email -%}<li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{%- endif -%}
-      {%- if site.phone -%}<li><span>Phone</span><a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a></li>{%- endif -%}
-    </ul>
-  </section>
 
 </div>

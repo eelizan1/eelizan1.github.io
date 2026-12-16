@@ -27,6 +27,7 @@ header_pages:
   - about.md
   - work.md
   - blog/index.html
+  - contact.md
 
 minima:
   show_excerpts: true
