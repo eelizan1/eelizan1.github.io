@@ -1,0 +1,16 @@
+- company: Pandora (SiriusXM)
+  role: Software Engineer III, Ad Delivery
+  dates: 2022 to present
+  summary: Builds the systems behind ad delivery and real-time campaign tracking for millions of listeners. Created AI workflows that triage on-call incidents and automate weekly release and logging chores, and SLO monitoring in Prometheus and Grafana.
+- company: T-Mobile
+  role: Software Engineer, Digital Supply Chain
+  dates: 2020 to 2022
+  summary: Built retail and supply chain software at national scale, including Kafka and Flink stream processing and automated inventory rebalancing between stores and distribution centers.
+- company: FinQuery
+  role: Software Engineer, Integrations
+  dates: 2019 to 2020
+  summary: Led a Stripe-based subscription payment system, built lease accounting features used by Fortune 500 clients, and integrated with third-party accounting APIs.
+- company: Daugherty Business Solutions
+  role: Software Engineer, Associate Consultant
+  dates: 2018 to 2019
+  summary: Delivered Java microservices across client engagements, including pricing forecasts and an automated onboarding pipeline for a hospitality forecasting system.

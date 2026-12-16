@@ -1,12 +1,14 @@
 title: Enrico Elizan
-tagline: Software engineer building practical apps, tools and AI assistants for small businesses.
-description: Freelance software engineer. Custom web apps, AI assistants and backend systems for small businesses, plus write-ups of what I'm building.
+tagline: Software engineer with 7+ years of experience, helping businesses automate their workflows, put AI to work, and build the tools they run on.
+description: Atlanta-based software engineer offering workflow automation, AI consultancy, and custom web apps and internal tools, plus write-ups of what I'm building.
 author: Enrico Elizan
 url: "https://eelizan1.github.io"
 baseurl: ""   # set to "/<repo-name>" if this is not the <user>.github.io repo
 
-# Optional: set this to show an email button in the Contact section and footer.
-# email: you@example.com
+# Contact details shown in the Contact section and footer.
+email: eelizanjr@outlook.com
+phone: "678-517-4706"
+location: Atlanta, GA
 
 theme: minima
 plugins:
@@ -31,6 +33,7 @@ minima:
   date_format: "%B %-d, %Y"
   social_links:
     github: eelizan1
+    linkedin: enrico-elizan
 
 exclude:
   - README.md

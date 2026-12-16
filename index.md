@@ -3,10 +3,11 @@ layout: landing
 title: Home
 ---
 
-I'm Enrico, a software engineer who builds practical software for small businesses. Most of my
-work starts with a simple question: what does this business already do by hand, and how can
-software take that load off without changing what customers like about it?
+I'm Enrico, an Atlanta-based software engineer with more than seven years of experience across ad
+tech, fintech and supply chain. I've built event-driven systems, payment platforms and
+observability tools at companies like Pandora, T-Mobile and FinQuery, and lately a lot of AI
+workflows that take repetitive work off people's plates.
 
-Lately that has meant AI assistants that work over plain text messages, small web dashboards for
-owners, and the backend pieces that hold it all together. I care about software that is reliable,
-easy to change, and honest about what it can and can't do.
+I bring that same approach to smaller businesses: find what's still done by hand, automate it, and
+build tools that fit how the business already runs. My latest project, Juniper, is a text-message
+ordering assistant for my wife's sourdough bakery.

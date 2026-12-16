@@ -4,14 +4,20 @@ title: About
 permalink: /about/
 ---
 
-I'm Enrico Elizan, a software engineer based on the US East Coast. I build custom software for
-small businesses: ordering systems, internal tools, AI assistants and the backend services behind
-them.
+I'm Enrico Elizan, a software engineer based in Atlanta with more than seven years of experience
+building event-driven architectures, observability systems and AI workflow solutions across ad
+tech, fintech and supply chain. I studied computer science at Georgia State University.
 
-My most recent project is [Juniper]({{ "/blog/2026/12/15/building-juniper/" | relative_url }}),
-a text-message ordering assistant for my wife's sourdough business. It's a good example of how I
-like to work: start from the way people already do things, let AI handle the conversation, and
-keep plain, testable code in charge of anything that has to be right.
+I also help businesses with workflow automation, AI consultancy, and custom
+web apps and internal tools. My most recent project is
+[Juniper]({{ "/blog/2026/12/15/building-juniper/" | relative_url }}), a text-message ordering
+assistant for my wife's sourdough business. It's a good example of how I like to work: start from
+the way people already do things, let AI handle the conversation, and keep plain, testable code in
+charge of anything that has to be right.
+
+## Experience
+
+{% include experience.html %}
 
 ## How I work
 
@@ -21,4 +27,4 @@ keep plain, testable code in charge of anything that has to be right.
 
 ## Get in touch
 
-The best way to reach me is through the [contact section]({{ "/#contact" | relative_url }}) on the home page.
+Email [{{ site.email }}](mailto:{{ site.email }}) or call or text {{ site.phone }}.

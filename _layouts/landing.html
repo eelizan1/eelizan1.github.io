@@ -16,6 +16,8 @@ layout: default
   <section class="section" id="about">
     <h2 class="section-heading">About</h2>
     <div class="section-body">{{ content }}</div>
+    <h3 class="subsection-heading">Experience</h3>
+    {% include experience.html %}
   </section>
 
   <section class="section" id="services">
@@ -47,8 +49,15 @@ layout: default
     <p>Have a project in mind, or a process that eats too much of your week? Tell me about it and I'll reply with how I'd approach it.</p>
     <p class="hero-actions">
       {%- if site.email -%}<a class="button" href="mailto:{{ site.email }}">Email me</a>{%- endif -%}
-      <a class="button{% if site.email %} button-quiet{% endif %}" href="https://github.com/{{ site.minima.social_links.github }}">GitHub</a>
+      {%- if site.phone -%}<a class="button button-quiet" href="tel:+1{{ site.phone | remove: '-' }}">Call or text</a>{%- endif -%}
     </p>
+    <ul class="contact-list">
+      {%- if site.email -%}<li><span>Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{%- endif -%}
+      {%- if site.phone -%}<li><span>Phone</span><a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a></li>{%- endif -%}
+      {%- if site.minima.social_links.linkedin -%}<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.minima.social_links.linkedin }}">linkedin.com/in/{{ site.minima.social_links.linkedin }}</a></li>{%- endif -%}
+      <li><span>GitHub</span><a href="https://github.com/{{ site.minima.social_links.github }}">github.com/{{ site.minima.social_links.github }}</a></li>
+      {%- if site.location -%}<li><span>Based in</span>{{ site.location }}</li>{%- endif -%}
+    </ul>
   </section>
 
 </div>

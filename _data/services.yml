@@ -1,8 +1,6 @@
+- title: Workflow automations
+  summary: Find the repetitive work that eats your week, such as order intake, reporting, data entry and hand-offs between tools, and automate it so it runs reliably without you.
+- title: AI consultancy
+  summary: Practical advice on where AI fits in your business and where it doesn't, from picking the right use cases to designing assistants and agent workflows that are safe, measurable and worth the cost.
 - title: Custom web apps and internal tools
-  summary: Ordering systems, dashboards and admin tools shaped around how your business already runs, not the other way around.
-- title: AI assistants and automation
-  summary: Text, chat and email assistants built on large language models, with plain code in charge of prices, rules and anything that has to be right.
-- title: Backend systems and integrations
-  summary: Python services, databases and APIs, wired into the tools you use, such as SMS, payments, email and spreadsheets.
-- title: From prototype to production
-  summary: A working demo in days to test the idea, then hosting, monitoring and the hardening it needs to run every day.
+  summary: Dashboards, ordering systems, admin tools and integrations shaped around how your business already runs, built to be easy to change as you grow.

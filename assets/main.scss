@@ -112,8 +112,8 @@ pre code { background: transparent; padding: 0; }
 .more-link { font-size: 15px; margin-top: 1rem; }
 .contact p { font-size: 18px; }
 
-.service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem; }
-@media (max-width: 600px) { .service-grid { grid-template-columns: 1fr; } }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem; }
+@media (max-width: 760px) { .service-grid { grid-template-columns: 1fr; } }
 .service-card { background: $card; border-radius: 12px; padding: 1.4rem 1.5rem; }
 .service-card h3 { font-size: 21px; line-height: 1.25; margin-bottom: 0.5rem; }
 .service-card p { font-size: 15.5px; color: $ink-soft; margin: 0; line-height: 1.6; }
@@ -132,3 +132,19 @@ pre code { background: transparent; padding: 0; }
 .post-header .post-title, .page-heading { font-family: $serif; }
 .page-lede { font-family: $serif; font-size: 22px; line-height: 1.45; color: $ink-soft; margin-bottom: 2rem; }
 .feed-link { font-size: 14px; margin-top: 1.5rem; }
+
+/* Experience */
+.subsection-heading { font-size: 24px; margin: 2.5rem 0 0.5rem; }
+.experience { margin-bottom: 2rem; }
+.job { display: grid; grid-template-columns: 150px 1fr; gap: 1.25rem; padding: 1.25rem 0; border-top: 1px solid $grey-color-light; }
+.job:first-child { border-top: none; }
+.job-dates { font-size: 14px; color: $grey-color; margin: 0.3rem 0 0; }
+.job-title { font-size: 21px; line-height: 1.25; margin: 0; }
+.job-role { font-size: 15px; color: $brand-color; font-weight: 500; margin: 0.2rem 0 0.5rem; }
+.job-summary { font-size: 15.5px; color: $ink-soft; line-height: 1.6; margin: 0; font-family: $base-font-family; }
+@media (max-width: 600px) { .job { grid-template-columns: 1fr; gap: 0.25rem; } }
+
+/* Contact list */
+.contact-list { list-style: none; margin: 1.75rem 0 1rem; padding: 0; font-size: 16px; }
+.contact-list li { display: grid; grid-template-columns: 110px 1fr; padding: 0.5rem 0; border-top: 1px solid $grey-color-light; }
+.contact-list li span { color: $grey-color; font-size: 14px; }
