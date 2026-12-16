@@ -4,6 +4,8 @@ title: About
 permalink: /about/
 ---
 
+<img class="about-photo" src="{{ "/assets/images/enrico.jpg" | relative_url }}" alt="Photo of Enrico Elizan" width="200" height="200">
+
 I'm Enrico Elizan, a software engineer based in Atlanta with more than seven years of experience
 building event-driven architectures, observability systems and AI workflow solutions across ad
 tech, fintech and supply chain. I studied computer science at Georgia State University.

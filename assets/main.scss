@@ -154,3 +154,14 @@ pre code { background: transparent; padding: 0; }
 .footer-min { display: flex; align-items: center; justify-content: center; gap: 1.25rem; }
 .footer-icon, .footer-icon:visited { display: inline-flex; align-items: center; gap: 0.4rem; color: $grey-color; text-decoration: none; font-size: 14px; }
 a.footer-icon:hover { color: $brand-color; }
+
+/* Photos */
+.hero { display: flex; align-items: center; gap: 3rem; }
+.hero-text { flex: 1; min-width: 0; }
+.hero-photo { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid $grey-color-light; }
+@media (max-width: 760px) { .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1.75rem; } .hero-photo { width: 140px; height: 140px; } }
+.about-photo { float: right; width: 200px; height: 200px; border-radius: 50%; object-fit: cover; margin: 0.25rem 0 1rem 2rem; border: 1px solid $grey-color-light; }
+@media (max-width: 600px) { .about-photo { float: none; display: block; width: 140px; height: 140px; margin: 0 0 1.5rem; } }
+.post-content .job-title { margin: 0; }
+.post-content .job p { margin-bottom: 0; }
+.post-content .job .job-role { margin: 0.2rem 0 0.5rem; }
