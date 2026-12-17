@@ -4,10 +4,3 @@
   summary: A text-message ordering assistant for a one-person sourdough bakery. Customers and the baker text one number, two Claude agents handle the conversations, and plain Python decides every price, pickup window and status. Includes a web dashboard for the baker.
   stack: [Python, Claude, SMS, SQLite, Streamlit]
   writeup: /blog/2026/12/15/building-juniper/
-
-- title: Agentic Workflow Patterns
-  kicker: LLM workflow patterns
-  year: "2026"
-  summary: A hands-on Python repo that builds up from a single LLM call to structured output, tool calling and retrieval, then prompt chaining, routing and parallelization, using only the OpenAI SDK and Pydantic.
-  stack: [Python, OpenAI, Pydantic, asyncio]
-  writeup: /blog/2026/12/17/agentic-workflow-patterns/
