@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs><rect width="1100" height="470" fill="#ffffff"/>
+<text x="550.0" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Retrieval-augmented answer: one chat turn</text>
+<rect x="30" y="55" width="160" height="44" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="110.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">User</text>
+<line x1="110" y1="99" x2="110" y2="445" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="250" y="55" width="160" height="44" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="330.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Streamlit app</text>
+<line x1="330" y1="99" x2="330" y2="445" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="470" y="55" width="160" height="44" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+<text x="550.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">LanceDB</text>
+<line x1="550" y1="99" x2="550" y2="445" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="690" y="55" width="160" height="44" rx="10" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="770.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Prompt builder</text>
+<line x1="770" y1="99" x2="770" y2="445" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="910" y="55" width="160" height="44" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="990.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">LLM</text>
+<line x1="990" y1="99" x2="990" y2="445" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="110" y1="140" x2="330" y2="140" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="220.0" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">asks a question</text>
+<line x1="330" y1="190" x2="550" y2="190" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="440.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">search(query).limit(5)</text>
+<line x1="550" y1="240" x2="330" y2="240" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="440.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">top-5 chunks + metadata</text>
+<line x1="330" y1="290" x2="770" y2="290" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="550.0" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">format context + sources</text>
+<line x1="770" y1="340" x2="990" y2="340" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="880.0" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">system prompt + history</text>
+<line x1="990" y1="390" x2="330" y2="390" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="660.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">streamed tokens</text>
+<line x1="330" y1="435" x2="110" y2="435" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="220.0" y="427.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">answer + expandable sources</text>
+<text x="330" y="160" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">embeds the query automatically</text>
+</svg>
