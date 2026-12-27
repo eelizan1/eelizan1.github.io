@@ -1,6 +1,9 @@
 - title: Workflow automations
+  icon: workflow
   summary: Find the repetitive work that eats your week, such as order intake, reporting, data entry and hand-offs between tools, and automate it so it runs reliably without you.
 - title: AI consultancy
+  icon: bot
   summary: Practical advice on where AI fits in your business and where it doesn't, from picking the right use cases to designing assistants and agent workflows that are safe, measurable and worth the cost.
 - title: Custom web apps and internal tools
+  icon: app-window
   summary: Dashboards, ordering systems, admin tools and integrations shaped around how your business already runs, built to be easy to change as you grow.

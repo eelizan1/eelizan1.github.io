@@ -38,6 +38,7 @@ minima:
 
 exclude:
   - README.md
+  - ui
   - Gemfile
   - Gemfile.lock
   - vendor

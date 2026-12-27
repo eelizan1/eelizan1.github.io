@@ -1,0 +1,156 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../../*.md";
+@source "../../blog/*.html";
+@plugin "@tailwindcss/typography";
+
+@font-face {
+  font-family: "Selawik";
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/selawik-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Selawik";
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/selawik-latin-600-normal.woff2") format("woff2");
+}
+
+/* Palette. The -ink shades are for text and small white-on-color type, where
+   the lighter shape colors do not have enough contrast. */
+:root {
+  --teal: #3e97a9;
+  --teal-ink: #2a7a8b;
+  --coral: #fa9482;
+  --coral-ink: #c4472f;
+  --navy: #2c3e57;
+  --sand: #f2dfcb;
+  --wash: #fdf8f2;
+
+  /* shadcn/ui tokens */
+  --radius: 0.5rem;
+  --background: var(--sand);
+  --foreground: var(--navy);
+  --card: #ffffff;
+  --card-foreground: var(--navy);
+  --popover: #ffffff;
+  --popover-foreground: var(--navy);
+  --primary: var(--navy);
+  --primary-foreground: #ffffff;
+  --secondary: var(--sand);
+  --secondary-foreground: var(--navy);
+  --muted: var(--wash);
+  --muted-foreground: #5b6472;
+  --accent: var(--sand);
+  --accent-foreground: var(--navy);
+  --destructive: var(--coral-ink);
+  --border: #ecdccb;
+  --input: var(--navy);
+  --ring: var(--teal);
+}
+
+@theme inline {
+  --font-sans: "Selawik", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-teal: var(--teal);
+  --color-teal-ink: var(--teal-ink);
+  --color-coral: var(--coral);
+  --color-coral-ink: var(--coral-ink);
+  --color-navy: var(--navy);
+  --color-sand: var(--sand);
+  --color-wash: var(--wash);
+  --color-tone: var(--tone);
+  --color-tone-foreground: var(--tone-foreground);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+/* Cards take their color from data-tone, so Liquid can cycle through them. */
+[data-tone="teal"] { --tone: var(--teal-ink); --tone-foreground: #ffffff; }
+[data-tone="coral"] { --tone: var(--coral); --tone-foreground: var(--navy); }
+[data-tone="navy"] { --tone: var(--navy); --tone-foreground: #ffffff; }
+[data-tone="sand"] { --tone: var(--sand); --tone-foreground: var(--navy); }
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  a:focus-visible, summary:focus-visible { @apply outline-2 outline-offset-4 outline-ring; }
+}
+
+/* Markdown content: posts and the about text */
+.prose {
+  --tw-prose-body: #46505f;
+  --tw-prose-headings: var(--navy);
+  --tw-prose-lead: var(--muted-foreground);
+  --tw-prose-links: var(--teal-ink);
+  --tw-prose-bold: var(--navy);
+  --tw-prose-counters: var(--teal-ink);
+  --tw-prose-bullets: var(--coral);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--navy);
+  --tw-prose-quote-borders: var(--coral);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-code: var(--navy);
+  --tw-prose-pre-code: var(--navy);
+  --tw-prose-pre-bg: var(--wash);
+  --tw-prose-th-borders: var(--teal);
+  --tw-prose-td-borders: var(--border);
+
+  :where(h2, h3, h4) { font-weight: 600; letter-spacing: -0.015em; }
+  :where(a) { text-underline-offset: 3px; overflow-wrap: anywhere; }
+  :where(a:hover) { color: var(--coral-ink); }
+  :where(:not(pre) > code) { background: var(--wash); border: 1px solid var(--border); border-radius: 4px; padding: 0.1em 0.35em; font-weight: 400; overflow-wrap: anywhere; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  :where(:not(pre) > code)::before, :where(:not(pre) > code)::after { content: none; }
+  :where(pre) { border: 1px solid var(--border); border-radius: var(--radius-xl); font-size: 0.8em; line-height: 1.6; }
+  :where(table) { font-size: 0.9em; }
+
+  .callout { background: var(--sand); border-radius: var(--radius-xl); padding: 1.25rem 1.5rem; margin: 2rem 0; font-size: 1rem; }
+  .callout p { margin: 0 0 0.75rem; }
+  .callout p:last-child { margin-bottom: 0; }
+  .callout strong:first-child { display: block; color: var(--coral-ink); color: color-mix(in srgb, var(--coral-ink) 80%, black); }
+
+  .figure { margin: 2.25rem 0; }
+  .figure img { display: block; width: 100%; margin: 0; border-radius: var(--radius-xl); border: 1px solid var(--border); background: #fff; }
+  .figure-pair { display: grid; gap: 1.25rem; }
+  @media (width >= 40rem) { .figure-pair { grid-template-columns: 1fr 1fr; } }
+  .placeholder-box { aspect-ratio: 16 / 9; display: grid; place-content: center; text-align: center; padding: 1rem; border: 2px dashed var(--teal); border-radius: var(--radius-xl); background: var(--wash); color: var(--navy); }
+  .placeholder-label { font-size: 0.8rem; color: var(--muted-foreground); }
+
+  .sms { background: var(--sand); border-radius: var(--radius-xl); padding: 1.25rem; margin: 2rem 0; font-size: 1rem; line-height: 1.5; }
+  .sms p { width: fit-content; max-width: 80%; margin: 0 0 0.6rem; padding: 0.55rem 0.85rem; border-radius: 14px; }
+  .sms p:last-child { margin-bottom: 0; }
+  .sms .in { background: #fff; color: var(--navy); }
+  .sms .out { background: var(--navy); color: #fff; margin-left: auto; }
+  .sms .who { display: block; font-size: 0.75rem; font-weight: 600; opacity: 0.8; }
+}
+
+/* Code colors for Jekyll's highlighter (Rouge) */
+.highlight {
+  .c, .c1, .cm, .cs, .cp { color: #6b6f78; font-style: italic; }
+  .k, .kn, .kc, .kd, .kr, .kt, .ow, .o { color: var(--coral-ink); }
+  .s, .s1, .s2, .sd, .se, .sa, .si, .sb, .sh { color: #1f6b7b; }
+  .nf, .nc, .nn, .nd, .fm, .nt { color: var(--navy); font-weight: 600; }
+  .mi, .mf, .mh, .il, .nb, .bp, .no, .na { color: #7a4a9e; }
+}
