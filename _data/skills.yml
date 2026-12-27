@@ -1,0 +1,10 @@
+- title: Languages
+  items: [Python, Java]
+- title: AI and agents
+  items: [Claude, OpenAI, Tool use, Retrieval, Pydantic]
+- title: Data and streaming
+  items: [Kafka, Flink, Postgres, SQLite]
+- title: Apps and integrations
+  items: [FastAPI, Streamlit, Twilio, Stripe]
+- title: Observability
+  items: [Prometheus, Grafana]

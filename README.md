@@ -4,16 +4,21 @@ Personal freelance site with a blog, built with Jekyll and hosted on GitHub Page
 
 ## Site structure
 
-- `/` home page: hero, about, services, selected work, latest posts, contact (`_layouts/landing.html`, about text in `index.md`)
+- `/` home page: hero, about, services, selected work (`index.md`)
+- `/about/` intro, education, experience, skills, how I work (`about.md`)
 - `/work/` all projects (`work.md`)
 - `/blog/` all posts (`blog/index.html`); posts live at `/blog/YYYY/MM/DD/slug/`, feed at `/blog/feed.xml`
-- `/about/` longer about page (`about.md`)
+- `/contact/` (`contact.md`)
 
 ## Edit content
 
-- Services: `_data/services.yml`
-- Projects: `_data/projects.yml` (`writeup:` links a project to its blog post, `link:` to a live site)
-- Tagline, title, and optional contact email: `_config.yml` (uncomment `email:` to show an Email button)
+None of this needs Node:
+
+- Hero heading and the three labels around the photo: front matter of `index.md`
+- Services: `_data/services.yml` (`icon:` is `workflow`, `bot` or `app-window`)
+- Projects: `_data/projects.yml` (`writeup:` links a project to its blog post, `link:` to a live site, `image:` adds a picture)
+- Experience, education and skills: `_data/experience.yml`, `_data/education.yml`, `_data/skills.yml`
+- Tagline, title and contact details: `_config.yml`
 - Old post URLs: add `redirect_from:` to a post's front matter
 
 ## Hosting
@@ -67,9 +72,23 @@ Then open http://localhost:4000.
 
 ## Change the look
 
-Site title, description and links live in `_config.yml`. The theme is
-[minima](https://github.com/jekyll/minima); edit the `about.md` page or the
-`minima:` settings in `_config.yml` to adjust it.
+The design is built from [shadcn/ui](https://ui.shadcn.com) React components in `ui/`. They render
+once, at build time, to the Jekyll templates and `assets/site.css`, so the live site ships no React
+and GitHub Pages builds it as before. The generated files are committed: `_layouts/*.html`,
+`_includes/{contact-list,post-list,project-card}.html`, `assets/site.css` and `assets/fonts/`.
+Edit the source in `ui/src`, not those files.
+
+```bash
+cd ui
+npm install
+npm run build
+```
+
+- Colors, fonts and post styles: `ui/src/site.css`
+- Page templates: `ui/src/templates/`
+- Add another shadcn/ui component: `npx shadcn@latest add <name>` from `ui/`
+
+Run the build too if you use a new Tailwind class in a page, and commit the result.
 
 ## Screenshots and figures
 

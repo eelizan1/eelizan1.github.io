@@ -1,11 +1,2 @@
-<ul class="post-list">
-  {%- assign n = include.limit | default: 1000 -%}
-  {%- for post in include.posts limit: n -%}
-  <li>
-    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-    <span class="post-meta">{{ post.date | date: date_format }}{% if post.reading_time %}<span class="dot">&middot;</span>{{ post.reading_time }}{% endif %}</span>
-    <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-    {%- if site.minima.show_excerpts -%}<div class="post-excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</div>{%- endif -%}
-  </li>
-  {%- endfor -%}
-</ul>
+{%- comment -%}Generated from ui/src by `npm run build`. Do not edit by hand.{%- endcomment -%}
+{%- assign n = include.limit | default: 1000 -%}<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{%- for post in include.posts limit: n -%}<div data-slot="card" class="flex flex-col rounded-xl border py-6 text-card-foreground relative gap-4 overflow-hidden border-none bg-wash pt-0 shadow-md transition-shadow focus-within:ring-[3px] focus-within:ring-ring/50 hover:shadow-xl" data-tone="{% cycle 'teal', 'coral', 'navy' %}"><p class="flex flex-wrap justify-between gap-x-4 bg-tone px-6 py-4 text-sm font-semibold text-tone-foreground"><time dateTime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: site.minima.date_format }}</time>{%- if post.reading_time -%}<span>{{ post.reading_time }}</span>{%- endif -%}</p><div data-slot="card-header" class="@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6"><div data-slot="card-title" class="font-semibold text-xl leading-snug text-navy"><h2><a href="{{ post.url | relative_url }}" class="outline-none after:absolute after:inset-0">{{ post.title | escape }}</a></h2></div></div><div data-slot="card-content" class="px-6 leading-relaxed text-muted-foreground">{{ post.excerpt | strip_html | truncatewords: 40 }}</div></div>{%- endfor -%}</div>

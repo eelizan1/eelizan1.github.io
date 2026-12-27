@@ -1,25 +1,5 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-
-  <header class="post-hero">
-    {%- if page.eyebrow -%}<p class="eyebrow">{{ page.eyebrow | escape }}</p>{%- endif -%}
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    {%- if page.subtitle -%}<p class="post-subtitle">{{ page.subtitle | escape }}</p>{%- endif -%}
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.reading_time -%}<span class="dot">&middot;</span>{{ page.reading_time }}{%- endif -%}
-      {%- if page.author -%}<span class="dot">&middot;</span><span itemprop="author">{{ page.author }}</span>{%- endif -%}
-    </p>
-  </header>
-
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
-  </div>
-
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
-</article>
+{%- comment -%}Generated from ui/src by `npm run build`. Do not edit by hand.{%- endcomment -%}
+<article class="relative px-6 pt-8 pb-20 sm:px-12 lg:px-20" itemScope="" itemType="http://schema.org/BlogPosting"><div aria-hidden="true" class="max-lg:hidden"><div class="aspect-[10/9] absolute top-4 right-20 w-44"><span class="absolute top-0 left-1/2 w-[55%] -translate-x-1/2 rounded-full aspect-square bg-teal"></span><span class="absolute bottom-0 left-0 w-[55%] rounded-full aspect-square bg-sand"></span><span class="absolute right-0 bottom-0 w-[55%] rounded-full aspect-square bg-coral"></span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" class="absolute top-8 right-72 size-5 rotate-12 text-coral"><path d="M21 3v18L3 12Z"></path></svg><svg viewBox="0 0 84 64" fill="currentColor" class="absolute top-36 right-10 w-16 text-teal"><circle cx="9" cy="9" r="8"></circle><circle cx="32" cy="9" r="6"></circle><circle cx="55" cy="9" r="5"></circle><circle cx="78" cy="9" r="2.5"></circle><circle cx="9" cy="32" r="8"></circle><circle cx="32" cy="32" r="6"></circle><circle cx="55" cy="32" r="5"></circle><circle cx="78" cy="32" r="2.5"></circle><circle cx="9" cy="55" r="8"></circle><circle cx="32" cy="55" r="6"></circle><circle cx="55" cy="55" r="5"></circle><circle cx="78" cy="55" r="2.5"></circle></svg><span class="absolute rounded-full bg-current top-32 right-80 size-2 text-navy"></span></div><header class="relative lg:min-h-48 lg:max-w-[68%]">{%- if page.eyebrow -%}<p class="mb-4 font-semibold text-teal-ink">{{ page.eyebrow | escape }}</p>{%- endif -%}<h1 class="text-3xl leading-tight font-semibold tracking-tight text-pretty text-navy sm:text-4xl sm:leading-tight lg:text-5xl lg:leading-tight" itemProp="name headline">{{ page.title | escape }}</h1>{%- if page.subtitle -%}<p class="mt-5 text-xl leading-relaxed text-muted-foreground">{{ page.subtitle | escape }}</p>{%- endif -%}<p class="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted-foreground"><time dateTime="{{ page.date | date_to_xmlschema }}" itemProp="datePublished">{{ page.date | date: site.minima.date_format }}</time>{%- if page.reading_time -%}<span>{{ page.reading_time }}</span>{%- endif -%}{%- if page.author -%}<span itemProp="author">{{ page.author }}</span>{%- endif -%}</p></header><div class="prose mx-auto mt-12 max-w-3xl text-lg" itemProp="articleBody">{{ content }}</div></article>
