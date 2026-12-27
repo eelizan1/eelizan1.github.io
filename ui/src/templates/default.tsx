@@ -10,7 +10,7 @@ function NavLinks({ className }: { className: string }) {
       {'{%- assign link = site.pages | where: "path", path | first -%}'}
       <a
         href={url("link.url")}
-        aria-current={"{% if page.url contains link.url %}page{% else %}false{% endif %}" as "page"}
+        aria-current={"{% if page.url == link.url or link.url != '/' and page.url contains link.url %}page{% else %}false{% endif %}" as "page"}
         className={className}
       >
         {"{{ link.title | escape }}"}
