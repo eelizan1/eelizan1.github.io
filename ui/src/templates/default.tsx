@@ -77,7 +77,8 @@ export function DefaultLayout() {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#f2dfcb" />
         {"{%- seo -%}"}
-        <link rel="stylesheet" href={url('"/assets/site.css"')} />
+        {/* The build time keeps a cached stylesheet from being used with newer pages. */}
+        <link rel="stylesheet" href={`${url('"/assets/site.css"')}?v={{ site.time | date: "%s" }}`} />
         {"{%- feed_meta -%}"}
       </head>
       <body className="relative isolate min-h-screen bg-background px-3 py-3 font-sans text-foreground antialiased sm:px-6 sm:py-12">

@@ -8,14 +8,17 @@ export function ProjectCard() {
   return (
     <>
       {"{%- assign p = include.project -%}"}
-      <Card className="grid gap-0 overflow-hidden border-none bg-wash py-0 shadow-md lg:grid-cols-[1fr_1.25fr]">
+      <Card className="gap-0 overflow-hidden border-none bg-wash py-0 shadow-md lg:grid lg:grid-cols-[1fr_1.25fr]">
         <If cond="p.image">
-          <img
-            src={url("p.image")}
-            alt="{{ p.image_alt | escape }}"
-            loading="lazy"
-            className="aspect-[6/5] size-full bg-sand object-cover"
-          />
+          {/* The box sets the size, not the image: WebKit stretches an image with a percentage height to the whole card. */}
+          <div className="relative aspect-[6/5] bg-sand lg:aspect-auto lg:min-h-96">
+            <img
+              src={url("p.image")}
+              alt="{{ p.image_alt | escape }}"
+              loading="lazy"
+              className="absolute inset-0 size-full object-cover"
+            />
+          </div>
         </If>
         <div className="flex flex-col justify-center gap-5 py-8">
           <CardHeader>
