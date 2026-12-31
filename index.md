@@ -8,7 +8,7 @@ highlights:
   - label: Experience
     value: 7+ years
   - label: Latest project
-    value: Juniper
+    value: Lesson booking
   - label: Based in
     value: Atlanta, GA
 ---
@@ -19,5 +19,6 @@ observability tools at companies like Pandora, T-Mobile and FinQuery, and lately
 workflows that take repetitive work off people's plates.
 
 I bring that same approach to smaller businesses: find what's still done by hand, automate it, and
-build tools that fit how the business already runs. My latest project, Juniper, is a text-message
-ordering assistant for my wife's sourdough bakery.
+build tools that fit how the business already runs. My latest project is a text-message
+booking assistant for a tennis and pickleball coach. Before that came Juniper, an ordering assistant
+for my wife's sourdough bakery.

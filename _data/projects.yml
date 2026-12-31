@@ -1,3 +1,11 @@
+- title: Lesson booking assistant
+  kicker: Client project
+  year: "2026"
+  summary: A text-message booking assistant for a tennis and pickleball coach. Clients text to book, move, swap or cancel lessons, and the coach texts the same number to run the schedule. Two Claude agents handle the conversations, and plain Python enforces every booking rule. A working proof of concept with a web dashboard and a Google Sheets record.
+  stack: [Python, FastAPI, Claude, React, PostgreSQL, Google Sheets]
+  image: /assets/images/lesson-booking/phones-booking.png
+  image_alt: Two phones showing a client booking a lesson by text and the coach checking the schedule
+  writeup: /blog/2026/12/30/lesson-booking-by-text/
 - title: Juniper
   kicker: AI ordering assistant
   year: "2026"
