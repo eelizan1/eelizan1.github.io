@@ -3,14 +3,6 @@ layout: landing
 title: Home
 headline: Hi, I'm Enrico Elizan, a
 role: freelance software engineer.
-# The three labels around the photo
-highlights:
-  - label: Experience
-    value: 7+ years
-  - label: Latest project
-    value: Lesson booking
-  - label: Based in
-    value: Atlanta, GA
 ---
 
 I'm Enrico, an Atlanta-based software engineer with more than seven years of experience across ad
