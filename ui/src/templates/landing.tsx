@@ -28,7 +28,7 @@ export function LandingLayout() {
               </Button>
             </div>
           </div>
-          <Portrait highlights />
+          <Portrait accents />
         </div>
       </section>
 
@@ -64,7 +64,7 @@ export function LandingLayout() {
       </section>
 
       <section id="work" className="relative px-6 py-12 sm:px-12 lg:px-20">
-        <Heading tone="navy">Selected work</Heading>
+        <Heading tone="navy">Client work</Heading>
         <Triangle className="top-16 right-[18%] size-5 rotate-12 text-teal max-sm:hidden" />
         <div className="mt-10 grid gap-8">
           {"{%- for p in site.data.projects limit: 3 -%}{% include project-card.html project=p %}{%- endfor -%}"}

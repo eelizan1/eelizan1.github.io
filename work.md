@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Work
+title: Client work
 permalink: /work/
 lede: Projects I've built, with write-ups where there is one.
 ---

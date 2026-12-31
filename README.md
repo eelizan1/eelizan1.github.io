@@ -4,9 +4,9 @@ Personal freelance site with a blog, built with Jekyll and hosted on GitHub Page
 
 ## Site structure
 
-- `/` home page: hero, about, services, selected work (`index.md`)
+- `/` home page: hero, about, services, client work (`index.md`)
 - `/about/` intro, education, experience, skills, how I work (`about.md`)
-- `/work/` all projects (`work.md`)
+- `/work/` client work (`work.md`)
 - `/blog/` all posts (`blog/index.html`); posts live at `/blog/YYYY/MM/DD/slug/`, feed at `/blog/feed.xml`
 - `/contact/` (`contact.md`)
 
@@ -14,7 +14,7 @@ Personal freelance site with a blog, built with Jekyll and hosted on GitHub Page
 
 None of this needs Node:
 
-- Hero heading and the three labels around the photo: front matter of `index.md`
+- Hero heading: front matter of `index.md`
 - Services: `_data/services.yml` (`icon:` is `workflow`, `bot` or `app-window`)
 - Projects: `_data/projects.yml` (`writeup:` links a project to its blog post, `link:` to a live site, `image:` adds a picture)
 - Experience, education and skills: `_data/experience.yml`, `_data/education.yml`, `_data/skills.yml`
