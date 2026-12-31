@@ -20,7 +20,8 @@ already do, with an assistant on the other end that knows the schedule, follows 
 brings the coach in when a person is needed.
 
 This post covers what it does, how it is designed, and the patterns that keep two AI agents
-dependable: routing, guardrails, orchestration and an escalation policy written in Markdown.
+dependable: routing, guardrails, orchestration, sliding-window memory and an escalation policy written
+in Markdown.
 
 {% include screenshot.html src="/assets/images/lesson-booking/phones-booking.png" title="Two phones: a client books a private lesson by text, and the coach asks what is on Thursday" caption="A client books by text, and the coach checks the day from the same number." %}
 
@@ -174,6 +175,29 @@ One text from one client can update the schedule, alert the coach, offer the spo
 close a swap that is no longer possible. The agent made a single tool call, and the steps after it
 happen the same way every time.
 
+## Pattern 5: Sliding-window memory
+
+A client might text the same number for months, and sending that whole history to the model every time
+would make each request bigger and slower. Instead, the agent sees a sliding window: the last 20 texts
+in the conversation, counting both sides and the automatic ones.
+
+```python
+# From agents/base.py
+HISTORY_LIMIT = 20  # texts of this conversation the agent sees
+
+messages = history_to_messages(self._log.conversation(phone)[-HISTORY_LIMIT:])
+```
+
+This is context management: choosing what the model sees on each call. Older texts drop out of the
+window, but nothing about a booking is lost, because the conversation is never the record. The
+database is the source of truth. Each turn starts with the client's name, upcoming lessons and open
+swap requests read fresh from it, and the agent looks up times and bookings with tools instead of
+trusting an earlier reply.
+
+The window is for following the conversation, such as knowing what "yes" or "the second one" refers
+to. Incoming and automatic texts are marked with the time they were sent, and the agent's earlier
+replies are followed by a note of the tools it used, so it can tell what it already checked.
+
 ## The coach's dashboard
 
 Texting is good for quick questions, and a screen is better for seeing the whole week. The React
@@ -209,6 +233,8 @@ When `escalation.md` changes, the evals show whether the assistant's judgment ch
   buried in code.
 - **Match the guardrail to the damage.** Moving one lesson is easy to undo. Calling off a day isn't, so
   code insists on a second yes.
+- **Remember the conversation, look up the facts.** A short window is enough when the database holds
+  everything that matters.
 - **Let code handle the chain reaction.** The model starts an action, and plain services finish it.
 
 ## What's next
